@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pop-up</title>
+<style>
+body {
+  margin: 0;
+}
+#popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#popup img {
+  max-width: 90%;
+  max-height: 90%;
+}
+#close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<div id="popup">
+  <span id="close" onclick="document.getElementById('popup').style.display='none'">✖</span>
+  <img src="https://drive.google.com/file/d/1Wjm5mvIpPaTse8O5vOuj9ka_V2iE5SPu/view?usp=sharing">
+</div>
+</body>
+</html>
